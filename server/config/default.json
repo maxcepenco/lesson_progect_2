@@ -1,0 +1,6 @@
+{
+  "serverPort": 5000,
+  "dbUrl": "mongodb+srv://cep211993:vdkf3kot3@cluster0.j4naknt.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0",
+  "secretKey": "secret-key",
+  "filePath": "/media/macs/Локальный диск/0_JS_BACKEND/Progect/NodeJS/pr2/server/files"
+}
